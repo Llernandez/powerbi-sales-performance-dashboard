@@ -8,11 +8,7 @@ The project covers the full workflow I do for clients: **cleaning messy source d
 building a star-schema model → writing DAX → designing a clear report → turning the
 numbers into recommendations.**
 
-> **Status: work in progress.** The dataset, data-generation script and theme are ready.
-> The Power BI report (`.pbix`) and screenshots are being added.
-
-<!-- ![Executive Overview](screenshots/01-executive-overview.png) -->
-
+![Executive Overview](screenshots/01-executive-overview.png)
 
 ---
 
@@ -47,8 +43,9 @@ numbers into recommendations.**
 | **Product Performance** | Category → product drill-down, margin vs sales, top products, return rates |
 | **Regions & Customers** | Target heatmap by region × month, sales by state, new vs returning customers, segments |
 
-<!-- ![Product Performance](screenshots/02-product-performance.png) -->
-<!-- ![Regions & Customers](screenshots/03-regions-customers.png) -->
+![Product Performance](screenshots/02-product-performance.png)
+
+![Regions & Customers](screenshots/03-regions-customers.png)
 
 ---
 
@@ -67,13 +64,15 @@ fixed in a documented Power Query step:
 The source folder is a **parameter** (`DataFolder`), so the report can point to a new
 location without editing any query.
 
+![Power Query applied steps](screenshots/power-query-steps.png)
+
 ## Data model
 Star schema with a dedicated date table, single-direction relationships and hidden keys.
 
 - **Fact:** Sales (order lines), Targets (monthly by region)
 - **Dimensions:** Date, Products, Customers, Regions
 
-<!-- ![Model](screenshots/model.png) -->
+![Model](screenshots/model.png)
 
 ## DAX highlights
 - Time intelligence: prior year, YoY %, YTD
