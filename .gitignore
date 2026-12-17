@@ -1,0 +1,18 @@
+# Personal notes (not part of the public portfolio)
+GUIDE.md
+notes/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+
+# Office / Power BI temp files
+~$*
+*.tmp

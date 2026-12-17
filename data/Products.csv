@@ -1,0 +1,55 @@
+ProductID,ProductName,Category,Subcategory,UnitCost,ListPrice,LaunchDate
+P001,Ridgeline 2P Tent,Camping,Tents,200.18,370.99,2022-07-13
+P002,Alder 4P Tent,Camping,Tents,83.87,158.99,2022-04-08
+P003,Cascade Ultralight Tent,Camping,Tents,209.7,363.99,2021-09-29
+P004,Ridgeline Family Dome Tent,Camping,Tents,225.15,390.99,2021-12-19
+P005,Alder Family Dome Tent,Camping,Tents,124.35,213.99,2023-06-09
+P006,Summit 20F Sleeping Bag,Camping,Sleeping Bags,62.43,123.99,2021-08-19
+P007,Trailhead 20F Sleeping Bag,Camping,Sleeping Bags,129.38,243.99,2021-05-16
+P008,Cascade Down Sleeping Bag,Camping,Sleeping Bags,50.31,90.99,2020-10-02
+P009,Summit Down Sleeping Bag,Camping,Sleeping Bags,48.23,92.99,2022-08-21
+P010,Summit Synthetic Sleeping Bag,Camping,Sleeping Bags,73.37,141.99,2022-03-04
+P011,Basecamp Synthetic Sleeping Bag,Camping,Sleeping Bags,98.61,194.99,2021-02-20
+P012,Granite Camp Stove,Camping,Camp Kitchen,30.02,67.99,2021-02-15
+P013,Summit Cookset,Camping,Camp Kitchen,50.13,103.99,2022-04-12
+P014,Alder Insulated Mug,Camping,Camp Kitchen,14.79,29.99,2021-05-01
+P015,Granite Insulated Mug,Camping,Camp Kitchen,25.51,53.99,2021-10-23
+P016,Granite Cooler,Camping,Camp Kitchen,17.74,36.99,2021-05-30
+P017,Northfork Cooler,Camping,Camp Kitchen,39.34,79.99,2021-10-20
+P018,Northfork Daypack 24L,Hiking,Backpacks,35.79,73.99,2022-08-12
+P019,Alder Trekking Pack 45L,Hiking,Backpacks,78.66,153.99,2021-04-01
+P020,Ridgeline Expedition Pack 65L,Hiking,Backpacks,93.0,173.99,2021-06-01
+P021,Summit Expedition Pack 65L,Hiking,Backpacks,92.31,181.99,2022-02-05
+P022,Ridgeline Carbon Trekking Poles,Hiking,Trekking Poles,51.05,108.99,2021-07-08
+P023,Summit Carbon Trekking Poles,Hiking,Trekking Poles,36.59,79.99,2021-03-02
+P024,Granite Aluminum Trekking Poles,Hiking,Trekking Poles,31.83,68.99,2020-09-26
+P025,Summit Compass,Hiking,Navigation,90.35,160.99,2021-11-26
+P026,Cascade GPS Watch,Hiking,Navigation,57.03,93.99,2024-07-11
+P027,Ridgeline GPS Watch,Hiking,Navigation,161.3,248.99,2021-06-05
+P028,Northfork Altimeter,Hiking,Navigation,161.45,284.99,2021-06-10
+P029,Cascade Rain Shell,Apparel,Jackets,143.97,284.99,2020-12-02
+P030,Trailhead Rain Shell,Apparel,Jackets,174.69,347.99,2021-09-10
+P031,Basecamp Insulated Jacket,Apparel,Jackets,70.12,146.99,2021-04-09
+P032,Northfork Insulated Jacket,Apparel,Jackets,109.03,241.99,2020-12-08
+P033,Basecamp Fleece Jacket,Apparel,Jackets,168.08,323.99,2022-09-21
+P034,Northfork Down Parka,Apparel,Jackets,116.3,228.99,2021-04-27
+P035,Basecamp Down Parka,Apparel,Jackets,74.15,151.99,2021-10-12
+P036,Alder Merino Base Layer Top,Apparel,Base Layers,21.66,52.99,2024-12-30
+P037,Ridgeline Merino Base Layer Bottom,Apparel,Base Layers,22.61,55.99,2022-08-13
+P038,Northfork Hiking Pants,Apparel,Pants,26.08,59.99,2021-08-16
+P039,Northfork Convertible Pants,Apparel,Pants,55.68,113.99,2024-09-05
+P040,Basecamp Softshell Pants,Apparel,Pants,60.01,122.99,2022-06-15
+P041,Cascade Waterproof Hiking Boots,Footwear,Hiking Boots,102.19,168.99,2024-04-04
+P042,Alder Waterproof Hiking Boots,Footwear,Hiking Boots,98.74,148.99,2021-08-24
+P043,Granite Mid Hiking Boots,Footwear,Hiking Boots,104.33,153.99,2021-04-18
+P044,Basecamp Mid Hiking Boots,Footwear,Hiking Boots,73.75,117.99,2022-10-12
+P045,Ridgeline Trail Running Shoes,Footwear,Trail Runners,100.66,165.99,2023-05-10
+P046,Alder Approach Shoes,Footwear,Trail Runners,66.44,98.99,2022-03-25
+P047,Basecamp Headlamp 300lm,Accessories,Headlamps,14.66,39.99,2021-06-15
+P048,Cascade Rechargeable Headlamp,Accessories,Headlamps,18.65,54.99,2021-10-23
+P049,Summit Rechargeable Headlamp,Accessories,Headlamps,18.18,50.99,2020-10-24
+P050,Northfork Insulated Bottle,Accessories,Water Bottles,10.72,32.99,2023-10-06
+P051,Granite Filter Bottle,Accessories,Water Bottles,14.01,39.99,2021-11-19
+P052,Northfork Filter Bottle,Accessories,Water Bottles,8.73,26.99,2022-01-27
+P053,Trailhead Liner Gloves,Accessories,Gloves,20.0,55.99,2022-07-18
+P054,Granite Insulated Gloves,Accessories,Gloves,11.77,29.99,2020-11-28
