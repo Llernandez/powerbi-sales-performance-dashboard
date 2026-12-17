@@ -25,8 +25,8 @@ numbers into recommendations.**
 - **South is the growth engine; Central is falling behind.** South grew **+23.6%** in 2025
   and reached **110%** of target. Central declined two years in a row (−9.8%, −2.2%) and
   reached only **86.5%** of target.
-- **Customers are moving online.** Online sales grew ~20% a year while store sales stayed
-  flat. Online share rose from **54% to 65%**.
+- **Customers are moving online.** Online sales grew ~20% a year while store sales slipped
+  7% in 2024 and then held flat. Online share rose from **54% to 65%**.
 - **Footwear is a margin and returns problem.** It has the lowest gross margin (~37%) and a
   return rate of ~12–13%, about **2× the company average**.
 - **The 2025 price increase worked.** Gross margin rose from **44.2% to 46.4%** while
